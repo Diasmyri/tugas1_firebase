@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "847407365721",
+    "project_id": "project1supabase",
+    "storage_bucket": "project1supabase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847407365721:android:5597fb943a5bd5227ffb48",
+        "android_client_info": {
+          "package_name": "com.example.latihan_pertemuan8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHqPVIM4VMECL0YAUsuXKoo-D2qatnq1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847407365721:android:cc11598dab6af24e7ffb48",
+        "android_client_info": {
+          "package_name": "com.example.myApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHqPVIM4VMECL0YAUsuXKoo-D2qatnq1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
