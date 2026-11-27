@@ -9,14 +9,17 @@ plugins {
 }
 
 android {
-    namespace = "com.example.latihan_pertemuan8"
-    compileSdk = flutter.compileSdkVersion
+    namespace = "com.example.login_firebase"
+    compileSdk = 37 // flutter_local_notifications membutuhkan SDK 37   // <-- DIUBAH
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
+        // Wajib untuk flutter_local_notifications
+        isCoreLibraryDesugaringEnabled = true          // <-- BARU
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+
 
     kotlinOptions {
         jvmTarget = JavaVersion.VERSION_17.toString()
