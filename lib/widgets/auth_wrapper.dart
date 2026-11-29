@@ -11,7 +11,6 @@ class AuthWrapper extends StatelessWidget {
     return StreamBuilder<User?>(
       stream: FirebaseAuth.instance.authStateChanges(),
       builder: (context, snapshot) {
-        // Menampilkan loading saat mengecek status login
         if (snapshot.connectionState == ConnectionState.waiting) {
           return const Scaffold(
             body: Center(child: CircularProgressIndicator()),
@@ -23,7 +22,6 @@ class AuthWrapper extends StatelessWidget {
           return UserInfoScreen(user: snapshot.data!);
         }
 
-        // Jika tidak ada data user, tampilkan halaman login
         return const LoginScreen();
       },
     );
