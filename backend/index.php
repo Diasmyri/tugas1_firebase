@@ -36,7 +36,6 @@ function httpPost(string $url, string $body, array $headers): array
         throw new RuntimeException('cURL error: ' . curl_error($ch));
     }
     $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
     return [$status, $response];
 }
 
