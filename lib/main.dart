@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'firebase_options.dart';
-import 'widgets/auth_wrapper.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:latihan_pertemuan8/firebase_options.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:latihan_pertemuan8/notification_service.dart';
+import 'package:latihan_pertemuan8/screens/dashboard_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
