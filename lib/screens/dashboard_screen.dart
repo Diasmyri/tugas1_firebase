@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:latihan_pertemuan8/api/api_service.dart';
-import 'package:latihan_pertemuan8/fcm_token_card.dart';
 import 'package:latihan_pertemuan8/models/user_profile.dart';
 import 'package:latihan_pertemuan8/notification_service.dart';
 import 'package:latihan_pertemuan8/screens/inbox_screen.dart';
@@ -222,11 +221,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
           ),
         ),
         const SizedBox(height: 8),
-        // Masih berguna untuk uji coba lewat Postman (materi 7)
-        const ExpansionTile(
-          title: Text('Info teknis: FCM Token'),
-          children: [FcmTokenCard()],
-        ),
       ],
     );
   }
