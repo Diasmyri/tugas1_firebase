@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:latihan_pertemuan8/api/api_service.dart';
-import 'package:latihan_pertemuan8/fcm_token_card.dart';
 import 'package:latihan_pertemuan8/models/activity.dart';
 import 'package:latihan_pertemuan8/models/app_notification.dart';
 import 'package:latihan_pertemuan8/models/chat.dart';
@@ -220,11 +219,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 subtitle: Text(
                   '${widget.user.email ?? ''} • ${profile?.role ?? '-'}',
                 ),
-              ),
-              const ExpansionTile(
-                leading: Icon(Icons.vpn_key_outlined),
-                title: Text('Info teknis: FCM Token'),
-                children: [FcmTokenCard()],
               ),
               ListTile(
                 leading: const Icon(Icons.logout, color: Colors.red),
