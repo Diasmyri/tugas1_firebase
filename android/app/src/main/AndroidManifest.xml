@@ -43,5 +43,12 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+!-- [Materi 10] Tombol telepon di ruang chat membuka aplikasi Telepon (url_launcher, skema tel:).
+             Android 11+ mewajibkan aplikasi lain yang ingin dibuka didaftarkan di <queries>. -->
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:scheme="tel"/>
+        </intent>
+
     </queries>
 </manifest>
